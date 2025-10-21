@@ -1,0 +1,96 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #d8b6ff;
+}
+
+.container {
+  background: #f3f3f3;
+  padding: 30px;
+  border-radius: 30px;
+  box-shadow: 15px 15px 30px rgba(0,0,0,0.15),
+              -10px -10px 25px rgba(255,255,255,0.8);
+}
+
+.calculator {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 270px;
+}
+
+#display {
+  width: 100%;
+  height: 70px;
+  border: none;
+  border-radius: 20px;
+  margin-bottom: 20px;
+  text-align: right;
+  font-size: 2rem;
+  padding-right: 15px;
+  background: #edf3f3;
+  box-shadow: inset 4px 4px 10px rgba(0,0,0,0.1),
+              inset -4px -4px 10px rgba(255,255,255,0.9);
+  color: #333;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+
+button {
+  border: none;
+  border-radius: 50%;
+  height: 60px;
+  width: 60px;
+  background: #edf0f3;
+  box-shadow: 6px 6px 12px rgba(0,0,0,0.1),
+              -6px -6px 12px rgba(255,255,255,0.8);
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+button:active {
+  box-shadow: inset 6px 6px 12px rgba(0,0,0,0.1),
+              inset -6px -6px 12px rgba(255,255,255,0.8);
+  transform: scale(0.97);
+}
+
+.equal {
+  grid-column: span 2;          
+  width: 135px;                
+  border-radius: 35px;          
+  background: linear-gradient(180deg, #f0b7cf, #e59ab6);
+  box-shadow: 6px 6px 12px rgba(182,122,147,0.35),
+              -6px -6px 12px rgba(255,255,255,0.9);
+  font-weight: 600;
+  font-size: 1.2rem;
+}
+
+
+
+@media (max-width: 500px) {
+  .calculator {
+    width: 90%;
+  }
+  button {
+    height: 55px;
+    width: 55px;
+  }
+  #display {
+    height: 60px;
+    font-size: 1.6rem;
+  }
+}
